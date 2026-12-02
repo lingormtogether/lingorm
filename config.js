@@ -758,6 +758,26 @@ const CONFIG = {
           ]
         }
       ]
+    },
+    "12-02": {
+      groups: [
+        {
+          name: "UNLOCK YOUR MOMENT WITH LINGLING",
+          start: "2026-12-02 17:00",
+          end:   "2026-12-03 17:00",
+          keywords: ["UNLOCK YOUR MOMENT WITH LINGLING"],
+          // 标签按后台提供的格式分行（两行）：活动标签（曼谷银行 M The Gift Portal 活动一行）/ 泰文名 + 全名标签
+          // 只有一个全名标签 #LinglingKwong → 主角默认 = Ling（单人），文案里不得出现 Orm
+          // 无品牌标签（Bangkok Bank 不在 THEME_BY_BRAND，只有 Dior）→ 品牌推不出主题，靠下面的 theme 字段指定
+          // theme: 与其它无品牌活动组（11-14 / 11-17 / 11-18 / 11-19 / 11-21 / 11-22 / 11-25）一致，默认「随机混搭」
+          //        （与 11-02 LINGLING BA SPACE7 同款；若想固定美妆 / 固定演技，把下面这行改成 theme: "beauty" / "acting"）
+          theme: "random",
+          tags: [
+            ["#BangkokBankMTheGiftPortalXLingLing"],
+            ["#หลิงหลิงคอง", "#LinglingKwong"]
+          ]
+        }
+      ]
     }
   }
 };
