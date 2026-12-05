@@ -814,6 +814,24 @@ const CONFIG = {
             ["#LinglingOneDayStoreManager"],
             ["#หลิงหลิงคอง", "#LinglingKwong"]
           ]
+        },
+        {
+          name: "ORM BA LEAPMOTOR B03X",
+          start: "2026-12-05 18:15",
+          end:   "2026-12-06 18:15",
+          keywords: ["ORM BA LEAPMOTOR B03X"],
+          // 标签按后台提供的格式分行（两行）：活动标签 / 泰文名 + 全名标签
+          // ⚠️ 第 2 行按本次后台给的顺序「#ออมกรณ์นภัส #OrmKornnaphat」（10-30 老组是全名在前），照当次格式写。
+          // 只有一个全名标签 #OrmKornnaphat → 主角默认 = Orm（单人），文案里不得出现 Ling
+          // theme: 品牌大使主题 leapmotor —— 每条正文必须含 Leapmotor B03X + 大使 / 合作身份，
+          //        且 Orm 用完整姓名；leapmotor 不出现在前台主题按钮里，只由分组 theme 指定。
+          // ⚠️ 与 10-30 同名（同一活动跨档期复用），不同日期不同窗口，前台不会同时出现两个同名分组。
+          // ⚠️ 与同日两组（BEE 15:45~15:45、SIAM CENTER 19:10~19:10）全程重叠，属正常，无需改 end。
+          theme: "leapmotor",
+          tags: [
+            ["#OrmSMILEwithB03X"],
+            ["#ออมกรณ์นภัส", "#OrmKornnaphat"]
+          ]
         }
       ]
     }
