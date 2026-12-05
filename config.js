@@ -796,6 +796,24 @@ const CONFIG = {
             ["#SiamCenterxLingLing"],
             ["#หลิงหลิงคอง", "#LinglingKwong"]
           ]
+        },
+        {
+          name: "BEE CHENG HIANG X LINGLING",
+          start: "2026-12-05 15:45",
+          end:   "2026-12-06 15:45",
+          keywords: ["BEE CHENG HIANG X LINGLING"],
+          // 标签按后台提供的格式分行（两行）：活动标签（美珍香一日店长活动一行）/ 泰文名 + 全名标签
+          // 只有一个全名标签 #LinglingKwong → 主角默认 = Ling（单人），文案里不得出现 Orm
+          // 无品牌标签（无 Dior / CK）→ 品牌推不出主题，靠下面的 theme 字段指定
+          // theme: 与其它无品牌活动组（11-17 / 11-18 / 11-19 / 11-21 / 11-22 / 11-25 / 12-02）一致，默认「随机混搭」
+          //        （若想固定美妆 / 固定演技，把下面这行改成 theme: "beauty" / "acting"）
+          // ⚠️ 与同日「LINGLING WM AT SIAM CENTER」（19:10 ~ 12-06 19:10）重叠：
+          //    12-05 19:10 ~ 12-06 15:45 两个分组同时在前台，属正常（用户按后台时间给的），无需改 end。
+          theme: "random",
+          tags: [
+            ["#LinglingOneDayStoreManager"],
+            ["#หลิงหลิงคอง", "#LinglingKwong"]
+          ]
         }
       ]
     }
