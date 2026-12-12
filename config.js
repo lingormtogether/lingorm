@@ -834,6 +834,26 @@ const CONFIG = {
           ]
         }
       ]
+    },
+    "12-12": {
+      groups: [
+        {
+          name: "GRAB THAI RARES NPT LINGORM",
+          start: "2026-12-12 20:00",
+          end:   "2026-12-13 20:00",
+          keywords: ["GRAB THAI RARES NPT LINGORM"],
+          // 标签按后台提供的格式分行（两行）：泰文活动标签（Grab x 佛统府 x LingOrm）/ 泰文名 + CP 标签
+          // 没有全名标签，但关键字含 LINGORM、第二行有 #LingOrm → 主角默认 = CP（双人），文案里两人完整姓名都要有
+          // 无品牌标签（Grab 不在 THEME_BY_BRAND，只有 Dior）→ 品牌推不出主题，靠下面的 theme 字段指定
+          // theme: 与其它无品牌活动组（11-17 / 11-18 / 11-19 / 11-21 / 11-22 / 11-25 / 12-02 / 12-05）一致，默认「随机混搭」
+          //        （若想固定美妆 / 固定演技，把下面这行改成 theme: "beauty" / "acting"）
+          theme: "random",
+          tags: [
+            ["#แกร็บxนครปฐมxหลิงออม"],
+            ["#หลิงออม", "#LingOrm"]
+          ]
+        }
+      ]
     }
   }
 };
