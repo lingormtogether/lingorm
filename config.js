@@ -854,6 +854,28 @@ const CONFIG = {
           ]
         }
       ]
+    },
+    "12-13": {
+      groups: [
+        {
+          name: "LINGORM FANMEETING IN SEOUL",
+          start: "2026-12-13 12:45",
+          end:   "2026-12-14 12:45",
+          keywords: ["LINGORM FANMEETING IN SEOUL"],
+          // 标签按后台提供的格式分行（两行）：英文活动标签（首尔粉丝见面会）/ 泰文名 + CP 标签
+          // 没有全名标签，但关键字含 LINGORM、第二行有 #LingOrm → 主角默认 = CP（双人），文案里两人完整姓名都要有
+          // 无品牌标签（无 Dior / CK）→ 品牌推不出主题，靠下面的 theme 字段指定
+          // theme: 与其它无品牌活动组（11-17 / 11-18 / 12-02 / 12-05 / 12-12）一致，默认「随机混搭」
+          //        （若想固定美妆 / 固定演技，把下面这行改成 theme: "beauty" / "acting"）
+          // ⚠️ 与 12-12「GRAB THAI RARES NPT LINGORM」（20:00 ~ 12-13 20:00）重叠：
+          //    12-13 12:45 ~ 20:00 两个分组同时在前台，属正常（用户按后台时间给的），无需改 end。
+          theme: "random",
+          tags: [
+            ["#LingOrmLoveinSeoul2026"],
+            ["#หลิงออม", "#LingOrm"]
+          ]
+        }
+      ]
     }
   }
 };
