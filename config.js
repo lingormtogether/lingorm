@@ -876,6 +876,27 @@ const CONFIG = {
           ]
         }
       ]
+    },
+    "12-31": {
+      groups: [
+        {
+          name: "LINGORM HNY ICONSIAM",
+          start: "2026-12-31 20:45",
+          end:   "2027-01-01 21:45",
+          keywords: ["LINGORM HNY ICONSIAM"],
+          // 标签按后台提供的格式分行（两行）：英文活动标签（ICONSIAM 跨年 HNY 2027）/ 泰文名 + CP 标签
+          // 没有全名标签，但关键字含 LINGORM、第二行有 #LingOrm → 主角默认 = CP（双人），文案里两人完整姓名都要有
+          // 无品牌标签（ICONSIAM 不在 THEME_BY_BRAND，只有 Dior）→ 品牌推不出主题，靠下面的 theme 字段指定
+          // theme: 与其它无品牌活动组（11-17 / 11-18 / 12-02 / 12-05 / 12-12 / 12-13）一致，默认「随机混搭」
+          //        （若想固定美妆 / 固定演技，把下面这行改成 theme: "beauty" / "acting"）
+          // 跨年时间窗：start 在 2026、end 在 2027，activeGroups() 用完整日期时间比较，跨天 / 跨年都正常。
+          theme: "random",
+          tags: [
+            ["#ICONSIAMxLingOrm2027"],
+            ["#หลิงออม", "#LingOrm"]
+          ]
+        }
+      ]
     }
   }
 };
